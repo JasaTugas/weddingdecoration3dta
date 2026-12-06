@@ -1,5 +1,5 @@
 // KONFIGURASI WEBSITE — ubah data ini sesuai usaha Anda.
-const WHATSAPP_NUMBER = "6281929801265"; // format internasional tanpa + atau 0 di depan
+const WHATSAPP_NUMBER = "6285281822720"; // format internasional tanpa + atau 0 di depan
 const MAP_QUERY = "Tangerang, Banten"; // ganti dengan alamat lengkap atau koordinat usaha
 const MAP_LABEL = "Tangerang, Banten — lokasi sementara";
 
