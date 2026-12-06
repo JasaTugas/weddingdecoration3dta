@@ -1,7 +1,7 @@
 // KONFIGURASI WEBSITE — ubah data ini sesuai usaha Anda.
 const WHATSAPP_NUMBER = "6285281822720"; // format internasional tanpa + atau 0 di depan
-const MAP_QUERY = "Kabupaten Tangerang, Banten"; // ganti dengan alamat lengkap atau koordinat usaha
-const MAP_LABEL = "Kabupaten Tangerang, Banten — lokasi usaha";
+const MAP_QUERY = "-6.2954854,106.4172906,17z"; // ganti dengan alamat lengkap atau koordinat usaha
+const MAP_LABEL = "PC39+RW5 Pasanggrahan, Kabupaten Tangerang, Banten — lokasi usaha";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
