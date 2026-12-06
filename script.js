@@ -1,6 +1,6 @@
 // KONFIGURASI WEBSITE — ubah data ini sesuai usaha Anda.
 const WHATSAPP_NUMBER = "6285281822720"; // format internasional tanpa + atau 0 di depan
-const MAP_QUERY = "-6.2954854,106.4198655"; // ganti dengan alamat lengkap atau koordinat usaha
+const MAP_QUERY = "-6.2955678,106.4198873"; // ganti dengan alamat lengkap atau koordinat usaha
 const MAP_LABEL = "Lokasi 3D Tenda Hajat, Pasanggrahan, Kabupaten Tangerang, Banten";
 
 const menuToggle = document.getElementById("menuToggle");
